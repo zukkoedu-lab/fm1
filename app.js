@@ -9,4 +9,3 @@ let crosses = [
     btn2: "Купить",
   },
 ];
-function  
